@@ -1,0 +1,37 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# AI-Powered Carbon Footprint Optimizer — Requirements
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Core Web Framework ────────────────────────────────────────────────────────
+streamlit
+streamlit_option_menu
+streamlit_tree_select
+
+# ── Data Science & Analysis ───────────────────────────────────────────────────
+pandas
+numpy
+scikit-learn
+statsmodels
+
+# ── Visualization ─────────────────────────────────────────────────────────────
+plotly
+altair
+
+# ── File Format Support ───────────────────────────────────────────────────────
+openpyxl
+xlsxwriter
+
+# ── Industrial Protocol Integration ──────────────────────────────────────────
+opcua
+
+# ── AI / LLM Integration ──────────────────────────────────────────────────────
+openai
+
+# ── Model Context Protocol (MCP) Client & Server ─────────────────────────────
+# Official MCP SDK — provides ClientSession, FastMCP, stdio/SSE/Streamable HTTP
+# transports. After install on Windows run:
+#   python VECarbonFootPrint\Scripts\pywin32_postinstall.py -install
+mcp
+
+# ── HTTP Utilities ─────────────────────────────────────────────────────────────
+urllib3
